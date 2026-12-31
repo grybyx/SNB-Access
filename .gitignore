@@ -1,0 +1,6 @@
+build/
+dist_out/
+managed/
+bepinex/
+prism/
+*.zip
